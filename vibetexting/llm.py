@@ -5,7 +5,8 @@ import time
 from typing import Optional, List
 from urllib import error, request
 
-OLLAMA_API_URL = "http://localhost:11434/api/generate"
+OLLAMA_BASE_URL = os.environ.get("VIBETEXTING_OLLAMA_URL", "http://localhost:11434").rstrip("/")
+OLLAMA_API_URL = f"{OLLAMA_BASE_URL}/api/generate"
 LM_STUDIO_BASE_URL = os.environ.get("VIBETEXT_LMSTUDIO_URL", "http://localhost:1234")
 DEFAULT_LLM_TIMEOUT = float(os.environ.get("VIBETEXT_LLM_TIMEOUT_SECONDS", "90"))
 LM_STUDIO_TIMEOUT = float(os.environ.get("VIBETEXT_LMSTUDIO_TIMEOUT_SECONDS", "240"))

@@ -1,0 +1,40 @@
+# Git and editor
+.git/
+.gitignore
+.DS_Store
+Thumbs.db
+
+# Local config and data
+.env
+.vibetexting/
+.freebuff/
+.gemini/
+.qwen/
+
+# Personal data
+my_vibe_profile.txt
+my_chat_history.txt
+
+# Python cache and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Node dependencies and build output
+node_modules/
+vibetexting-web/dist/
+vibetexting-whatsapp/node_modules/
+vibetexting-web/node_modules/
+
+# Docs and notes
+README_V1.md
+DEVELOPMENT_SESSION.md
+PROJECT_PROFILE.md
+texting_assistant_prompt.txt
+
+# Tests
+test_*.py

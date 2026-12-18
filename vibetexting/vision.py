@@ -8,7 +8,8 @@ import urllib.error
 VISION_CACHE_DIR = os.path.expanduser("~/.vibetexting/vision_cache")
 os.makedirs(VISION_CACHE_DIR, exist_ok=True)
 
-OLLAMA_API_URL = "http://localhost:11434/api/generate"
+OLLAMA_BASE_URL = os.environ.get("VIBETEXTING_OLLAMA_URL", "http://localhost:11434").rstrip("/")
+OLLAMA_API_URL = f"{OLLAMA_BASE_URL}/api/generate"
 VISION_MODEL = "llava"  # Default Ollama vision model
 
 def _get_cache_path(image_path: str) -> str:
